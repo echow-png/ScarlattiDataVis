@@ -1,0 +1,85 @@
+/* WRITE NEW STYLESHEET FOR INDEX
+
+
+* {
+   cursor: url('cursor2.png'), auto;
+}
+
+:active {
+    cursor: url('cursor1.png'), auto;
+}
+
+body {
+
+    /* box-sizing: border-box; */
+    /* margin: 0; */
+    height: 50vh;
+    margin: 0 auto;
+
+    background-color: rgb(20, 20, 20);
+    color: aliceblue;
+    
+    /* font-family: 'Courier New', Courier, monospace; */
+    font-family: "filosofia", serif;
+    font-weight: 700;
+    font-style: normal;
+    text-align: center;
+
+    /* border: 2px solid cadetblue; */
+
+
+}
+
+.title {
+    
+    margin: 18vh 0 8vh 0;    
+    padding: 0px;
+    font-size: 250%;
+    letter-spacing: 3px;
+    line-height: 15px;
+        /* border: 2px solid cadetblue; */
+
+
+}
+
+.subtitle {
+    margin: 0;
+    font-family: "filosofia-all-small-caps", serif;
+font-weight: 400;
+font-style: normal;
+letter-spacing: 3px;
+
+        /* border: 2px solid rgb(144, 185, 187); */
+
+}
+
+a.button {
+    text-decoration: none;
+     display: inline-block;
+    letter-spacing: 1px;
+    font-family: "filosofia", serif;
+    font-size: 130%;
+    font-weight: 400;
+    color: aliceblue;
+
+    padding: 1.5vh 3vw;
+    margin-top: 3vh;
+    margin-bottom: 3vh;
+    border-radius: 24px;
+
+    background-color: rgb(20,20,20);
+    border: 2px solid white;
+}
+
+.button:hover {
+  transition: 0.35s;
+  background-color: rgba(255, 255, 255, 0.8);
+  color: rgb(20,20,20);
+  box-shadow: 0 8px 16px 0 rgb(69, 68, 68);
+}
+
+#lines {
+    margin-bottom: -2vh;
+    /* border: 2px solid rgb(160, 95, 123); */
+
+} */
