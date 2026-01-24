@@ -11,6 +11,10 @@ let hoverOpacity = 0;
 let opacityUp = true;
 
 let node = [];
+// let roman;
+const roman = ["I", "II", "III", "IV", "V", "VI", "VII"];
+
+
 
 let lineX1;
 let lineX2;
@@ -35,18 +39,13 @@ function setValue(choice) {
 
 
 function preload () {
-  
+    myFont = loadFont('Filosofia SmallCaps Regular.otf');
     myVar = localStorage.getItem("selectedCSV") || "k208";
   
     data = loadTable('dataSheets/' + myVar + '.csv', 'csv', 'header', () => {
     console.log("Loaded:", myVar);
       });
       print(myVar);
-}
-
-
-function click208 () {
-    rect(20,20,500,500);
 }
 
 function setup() {
@@ -62,7 +61,7 @@ function setup() {
   rectMode(CENTER);
 
 //parameters for baseline
-  lineX1 = windowWidth*0.1;
+  lineX1 = windowWidth*0.1+8;
   lineX2 = windowWidth*0.9;
   lineY = windowHeight*0.6;
   
@@ -72,6 +71,8 @@ function setup() {
   var canvas = createCanvas(windowWidth-10, windowHeight*0.7-10);
   canvas.parent("dataVisSketch")
   background(BGcolor);
+      textFont(myFont);
+
   
 //make new nodes 
   for (i=0;i <= numPhrases+1; i++) {
@@ -88,7 +89,6 @@ function setup() {
 
 function draw() {
   
-    textFont('Courier New');
 
   
   let numPhrases = data.getRowCount();
@@ -105,7 +105,7 @@ function draw() {
   background(BGcolor);
 
 
-  lineX1 = windowWidth*0.1;
+  lineX1 = windowWidth*0.1+8;
   lineX2 = windowWidth*0.9;
   lineY = windowHeight*0.6;
   
@@ -117,11 +117,29 @@ function draw() {
   stroke(0);
 
 
+
+
+//background lines
+ for (i=6; i >= 0; i--) {
+    push();
+        stroke(40);
+        strokeWeight(0.5);
+        // setLineDash([windowWidth*0.01, windowWidth*0.01]);
+        blendMode(SCREEN);
+        line(lineX1,lineY-([i])*0.07*windowHeight,lineX2,lineY-([i])*0.07*windowHeight);
+    pop();
+        stroke(255);
+        strokeWeight(0.5);
+        text(roman[i], lineX1 -30 , lineY-([i])*0.07*windowHeight);
+}
+
 for (j=0; j <= numPhrases; j++) {
     //curve based on cadence type
     noFill();
+    strokeWeight(1);
     if (cadence[j] == 0) {
         stroke(255);
+        
       push();
         curve(
             node[j].x - 50,
@@ -236,7 +254,7 @@ for (j=0; j <= numPhrases; j++) {
     noStroke();
     fill(255);
     textAlign (LEFT);
-    textSize(numPhrases/6+windowWidth/100);
+    textSize(numPhrases/6+windowWidth/50);
     text('Scarlatti - Sonata ' + myVar, lineX1, 0.1*windowHeight);
   pop();
 

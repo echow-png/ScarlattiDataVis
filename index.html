@@ -7,20 +7,39 @@
     <script src="script.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.1.9/p5.js"></script>
     <script src="sketch.js"></script>
-    <script>
-        function click208 () {
-            alert('yuh');
-        }
-    </script>
     <link rel="stylesheet" href="https://use.typekit.net/exi7vkm.css">
     <link rel="stylesheet" href="indexstyle.css">
 </head>
 <body>
-    
-    <div id="dataVisSketch">
+    <div class="onHover">
+        <img src="cursor1.png" style="width: 20px;">
+    </div>
+          
+      <div class="keyGridVert">
+        <div><img src="cursor1.png"></div>
+        <div>Major Key</div>
+
+        <div><img src="cursor2.png"></div>
+        <div>Minor Key</div>
+
+        <div><img src="key images/key2.png" style="height: 50px;"></div>
+        <div>Perfect Cadence</div>
+
+        <div><img src="key images/key3.png" style="height: 50px;"></div>
+        <div>Imperfect Cadence</div>
+
+        <div><img src="key images/key4.png" style="height: 50px;"></div>
+        <div>Secondary Modulation</div>
+
+      </div>
+    <!-- <div class="key">
+        text
+        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    </div> -->
+    <div id="dataVisSketch" style="margin-top: 2vh; margin-left: 1vw;">
 
     </div>
-    <p style="opacity: 0;">Current Variable Value: <span id="display">k208</span></p>
+<p style="opacity: 0;">Current Variable Value: <span id="display">k208</span></p>
 
 <button class="button1" onclick="setValue('k141'); draw()">k141</button> 
 <button class="button1" onclick="setValue('k208'); draw()">k208</button>
@@ -30,8 +49,8 @@
 
     <!-- <button class="button1"> K208 </button>
     <button class="button1"> K208 </button> -->
-<br><br><br>
-    <a href="landing.html" class="button">Back</a>
+<br>
+    <a href="landing.html" class="backbutton">Back</a>
 
 
 </body>
