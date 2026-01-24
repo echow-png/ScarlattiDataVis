@@ -9,7 +9,15 @@
     cursor: url('cursor1.png'), auto;
 }
 
+::selection {
+  background: rgba(114, 102, 52, 0.634);
+  color: white;
+  text-shadow: none;
+
+}
+
 body {
+    overflow-x: hidden;
 
     /* box-sizing: border-box; */
     /* margin: 0; */
@@ -36,10 +44,8 @@ body {
     padding: 0px;
     font-size: 250%;
     letter-spacing: 3px;
-    line-height: 15px;
+    line-height: 2vh;
         /* border: 2px solid cadetblue; */
-
-
 }
 
 .subtitle {
@@ -49,26 +55,108 @@ font-weight: 400;
 font-style: normal;
 letter-spacing: 3px;
 
-        /* border: 2px solid rgb(144, 185, 187); */
 
+        /* border: 2px solid rgb(144, 185, 187); */
 }
 
+#lines {
+    margin-bottom: -10vh;
+    height: 70%; 
+    /* margin-top: -15vh; */
+}
 
+.onHover {
+    position: absolute;
+    margin: 5vh 92vw;
+    padding: 1vw;
+    /* background-color: blue; */
+}
+
+.onHover:hover + .keyGridVert {
+    transition: 0.5s;
+/* ????????? */
+    display: block;
+    position: absolute;
+    margin: 8vh 24vw;
+
+    /* width: 30vw; */
+    z-index: 1;
+  /* margin: 8vh 4vw; */
+
+  
+  display: inline-grid;
+  grid-template-columns: auto auto;
+  width: 350px;
+  /* background-color: dodgerblue; */
+  padding: 15px 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+}
+
+.key {
+    display: none;
+    position: absolute;
+    margin: 8vh 65vw;
+    /* width: 30vw; */
+    z-index: 1;
+    background-color: aqua;
+}
+
+.keyGrid {
+  margin: 4em auto;
+  display: grid;
+  grid-template-columns: auto auto auto auto auto;
+  width: 65vw;
+  /* background-color: dodgerblue; */
+  padding: 10px;
+}
+
+.keyGrid div {
+  /* width: 10vw; */
+  margin: auto;
+  /* background-color: #513d3d; */
+  padding: 8px 0;
+  text-align: center;
+}
+
+.keyGridVert {
+     display: none;
+    position: absolute;
+    margin: 18vh 5px;
+    
+}
+
+.keyGridVert div {
+  margin: auto 0;
+  /* background-color: #513d3d; */
+  padding: 15px;
+  text-align: left;
+  
+}
+
+.keyGridVert div img {
+  /* background-color: #c16a6a; */
+    display: block;
+  margin: 0 auto;   /* centers the image */
+  padding: 5px;
+}
 
 
 p {
-    margin: auto;
+    margin: 5px auto;
     width: 45vw;
-    letter-spacing: 1px;
-    font-size: 120%;
+    letter-spacing: 0.2px;
+    font-size: 16pt;
     font-weight: 100;
     text-align: left;
+    line-height: 21pt;
+
 }
 
-p.keyText {
+.keyText p {
     text-align: center;
     font-size: 100%;
-
 }
 
 
@@ -94,7 +182,7 @@ p.keyText {
   transition: 0.35s;
   background-color: rgba(255, 255, 255, 0.8);
   color: rgb(20,20,20);
-  box-shadow: 0 8px 16px 0 rgb(69, 68, 68);
+  /* box-shadow: 0 8px 16px 0 rgb(69, 68, 68); */
 }
 
 .button1 {
@@ -108,16 +196,41 @@ p.keyText {
     color: aliceblue;
 
     padding: 1.2vh 1.5vw;
-    margin: 1vh 2vw;
+    margin: -1vh 2vw 3vh;
     border-radius: 24px;
 
     background-color: rgb(20,20,20);
-    border: 2px solid white;
+    border: 1px solid white;
+}
+
+.backbutton {
+    transition: 0.35s;
+    text-decoration: none;
+    display: inline-block;
+    letter-spacing: 1px;
+    font-family: "filosofia", serif;
+    font-size: 130%;
+    font-weight: 400;
+    color: rgba(240, 248, 255, 0.651);
+
+    padding: 1.5vh 2vw;
+    margin: 4vh auto+2vw;
+    border-radius: 24px;
+
+    background-color: rgb(20,20,20);
+    border: 1px solid rgba(255, 255, 255, 0.37);
+}
+
+.backbutton:hover {
+  transition: 0.35s;
+  background-color: rgba(255, 255, 255, 0.8);
+  color: rgb(20,20,20);
+  /* box-shadow: 0 8px 16px 0 rgb(69, 68, 68); */
 }
 
 .button1:hover {
   transition: 0.35s;
   background-color: rgba(255, 255, 255, 0.8);
   color: rgb(20,20,20);
-  box-shadow: 0 8px 16px 0 rgb(69, 68, 68);
+  /* box-shadow: 0 8px 16px 0 rgb(69, 68, 68); */
 }
